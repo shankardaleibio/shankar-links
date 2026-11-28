@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1020">
+<meta name="description" content="Shankar Dalei Bio — all websites and social links in one place.">
+<meta property="og:title" content="Shankar Links | Shankar Dalei Bio">
+<meta property="og:description" content="My digital world in one link. Explore my websites and follow me.">
+<meta property="og:type" content="website">
+<title>Shankar Links — Shankar Dalei Bio</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#080d19;--panel:#111a2d;--panel2:#162239;--gold:#e8c778;--gold2:#f5dfa2;--text:#f7f7fb;--muted:#aab5ca;--line:rgba(255,255,255,.11);--shadow:0 20px 60px rgba(0,0,0,.3)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 50% -15%,#263452 0,transparent 48%),linear-gradient(160deg,#080d19,#0d1425 60%,#080d19);min-height:100vh}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit}.wrap{width:min(760px,100%);margin:auto;padding:28px 18px 44px}.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);font-weight:800}.brand-mark{width:34px;height:34px;border:1px solid rgba(232,199,120,.45);border-radius:12px;display:grid;place-items:center;background:rgba(232,199,120,.08)}.top-actions{display:flex;gap:8px}.icon-btn,.small-btn{border:1px solid var(--line);background:rgba(255,255,255,.045);color:var(--text);border-radius:12px;padding:10px 12px;cursor:pointer}.icon-btn:hover,.small-btn:hover{border-color:rgba(232,199,120,.55);background:rgba(232,199,120,.08)}
+.hero{text-align:center;padding:10px 10px 24px}.avatar{width:104px;height:104px;border-radius:32px;margin:0 auto 17px;background:linear-gradient(145deg,#f5dfa2,#b58a38);padding:2px;box-shadow:0 12px 40px rgba(232,199,120,.18)}.avatar-inner{width:100%;height:100%;border-radius:30px;background:#111a2d;display:grid;place-items:center}.avatar svg{width:66px;height:66px}.hero h1{font-size:clamp(28px,6vw,40px);line-height:1.1;margin:0 0 10px;letter-spacing:-.04em}.hero h1 span{color:var(--gold2)}.handle{color:var(--gold);font-size:14px;font-weight:650;margin-bottom:12px}.bio{color:var(--muted);font-size:14px;line-height:1.65;max-width:440px;margin:0 auto 18px}.socials{display:flex;justify-content:center;flex-wrap:wrap;gap:9px}.social{display:inline-flex;align-items:center;gap:8px;padding:10px 13px;border-radius:13px;border:1px solid var(--line);background:rgba(255,255,255,.045);font-size:13px;font-weight:650;transition:.2s}.social:hover{transform:translateY(-2px);border-color:rgba(232,199,120,.55);background:rgba(232,199,120,.08)}.social .sicon{font-size:16px}
+.notice{margin:8px 0 22px;border:1px solid rgba(232,199,120,.18);background:rgba(232,199,120,.055);padding:12px 14px;border-radius:15px;color:#d9c99f;font-size:12px;text-align:center}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:24px 2px 13px}.section-head h2{font-size:16px;margin:0;letter-spacing:.01em}.section-head p{margin:4px 0 0;color:var(--muted);font-size:12px}.count{font-size:12px;color:var(--muted)}
+.controls{display:grid;grid-template-columns:1fr auto;gap:9px;margin-bottom:13px}.search{width:100%;border:1px solid var(--line);border-radius:14px;padding:13px 14px;background:rgba(255,255,255,.045);color:var(--text);outline:none}.search:focus{border-color:rgba(232,199,120,.6)}.filter{border:1px solid var(--line);border-radius:14px;padding:0 12px;background:#111a2d;color:var(--text);max-width:140px}
+.link-list{display:grid;gap:11px}.link-card{position:relative;display:flex;align-items:center;gap:14px;padding:15px;border:1px solid var(--line);border-radius:19px;background:linear-gradient(120deg,rgba(255,255,255,.065),rgba(255,255,255,.025));box-shadow:0 7px 22px rgba(0,0,0,.12);transition:transform .2s,border-color .2s,background .2s;overflow:hidden}.link-card:hover{transform:translateY(-2px);border-color:rgba(232,199,120,.43);background:linear-gradient(120deg,rgba(232,199,120,.09),rgba(255,255,255,.025))}.link-icon{width:49px;height:49px;flex:0 0 49px;border-radius:15px;display:grid;place-items:center;font-size:22px;background:rgba(232,199,120,.11);border:1px solid rgba(232,199,120,.18)}.link-info{min-width:0;flex:1}.link-title{font-weight:750;font-size:15px;margin:0 0 5px}.link-desc{font-size:12px;color:var(--muted);line-height:1.45;margin:0}.link-tag{display:inline-block;font-size:10px;color:var(--gold);margin-top:7px;letter-spacing:.06em;text-transform:uppercase}.open-arrow{color:var(--gold);font-size:20px;padding:0 4px}.empty{display:none;padding:25px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:16px}
+.tools{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:20px 0}.tool-btn{border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--text);border-radius:12px;padding:11px 14px;font-size:12px;font-weight:700;cursor:pointer}.tool-btn.primary{background:linear-gradient(135deg,#e8c778,#b88b3e);color:#17120a;border:0}.tool-btn:hover{filter:brightness(1.08)}
+.footer{text-align:center;color:#7f8aa2;font-size:11px;line-height:1.7;margin-top:28px}.footer strong{color:#c6b27f}
+.modal{position:fixed;inset:0;background:rgba(3,6,13,.78);backdrop-filter:blur(9px);display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal.open{display:flex}.dialog{width:min(440px,100%);max-height:90vh;overflow:auto;background:#111a2d;border:1px solid var(--line);border-radius:22px;padding:20px;box-shadow:var(--shadow)}.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.dialog h3{margin:0;font-size:18px}.close{border:0;background:transparent;color:var(--muted);font-size:24px;cursor:pointer}.field{display:grid;gap:6px;margin:11px 0}.field label{font-size:12px;color:var(--muted)}.field input,.field select{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px;background:#0b1221;color:var(--text);outline:none}.field input:focus{border-color:var(--gold)}.form-actions{display:flex;gap:8px;margin-top:15px}.form-actions button{flex:1}.qr-box{text-align:center;padding:10px}.qr-box img{width:220px;height:220px;background:white;padding:8px;border-radius:12px;max-width:100%}.qr-box p{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+@media(min-width:620px){.wrap{padding-top:38px}.link-list{grid-template-columns:1fr 1fr}.link-card{min-height:105px}.link-card.featured{grid-column:span 2}.hero{padding-top:15px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">✺</span> SHANKAR LINKS</div>
+    <div class="top-actions">
+      <button class="icon-btn" id="shareTop" aria-label="Share profile" title="Share profile">↗</button>
+      <button class="icon-btn" id="installBtn" hidden title="Install website">＋</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="avatar"><div class="avatar-inner">
+      <svg viewBox="0 0 100 100" fill="none" aria-label="Lotus logo">
+        <path d="M50 77C31 77 18 65 15 48c17 0 30 8 35 29Z" fill="#E8C778"/>
+        <path d="M50 77C69 77 82 65 85 48 68 48 55 56 50 77Z" fill="#D7AC55"/>
+        <path d="M50 75C34 62 31 43 50 20 69 43 66 62 50 75Z" fill="#F5DFA2"/>
+        <path d="M50 77C24 77 12 85 8 91h84c-4-6-16-14-42-14Z" fill="#B88B3E"/>
+        <path d="M50 77V26" stroke="#FFF0C5" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div></div>
+    <h1>Shankar <span>Dalei</span></h1>
+    <div class="handle">@Tech_shankar01</div>
+    <p class="bio">Welcome to my digital world. Explore my websites, tools, projects and connect with me — all in one place.</p>
+    <div class="socials">
+      <a class="social" href="https://www.youtube.com/@Tech_shankar01" target="_blank" rel="noopener"><span class="sicon">▶</span>YouTube</a>
+      <a class="social" href="https://wa.me/919692552608" target="_blank" rel="noopener"><span class="sicon">◉</span>WhatsApp</a>
+      <a class="social" href="https://www.instagram.com/ishankardalei/" target="_blank" rel="noopener"><span class="sicon">◎</span>Instagram</a>
+      <a class="social" href="https://www.linkedin.com/in/shankar-dalei-34031b242/" target="_blank" rel="noopener"><span class="sicon">in</span>LinkedIn</a>
+    </div>
+  </section>
+
+  <div class="notice">✦ My websites, useful tools & creator links — carefully collected in one place ✦</div>
+
+  <section>
+    <div class="section-head"><div><h2>Explore my websites</h2><p>Open a project and explore</p></div><span class="count" id="count"></span></div>
+    <div class="controls">
+      <input class="search" id="search" type="search" placeholder="Search my websites..." aria-label="Search websites">
+      <select class="filter" id="category" aria-label="Filter category">
+        <option value="all">All projects</option><option value="tools">Tools</option><option value="culture">Culture</option><option value="creator">Creator</option><option value="contact">Contact</option>
+      </select>
+    </div>
+    <div class="link-list" id="links"></div>
+    <div class="empty" id="empty">No matching websites found. Try another search.</div>
+  </section>
+
+  <div class="tools">
+    <button class="tool-btn primary" id="shareBtn">↗ Share my page</button>
+    <button class="tool-btn" id="copyBtn">▣ Copy my link</button>
+    <button class="tool-btn" id="qrBtn">▦ My QR code</button>
+    <button class="tool-btn" id="manageBtn">⚙ Manage my links</button>
+  </div>
+  <footer class="footer">Made with <strong>✦</strong> by Shankar Dalei<br>One link. My whole digital world.</footer>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+  <div class="dialog">
+    <div class="dialog-head"><h3 id="dialogTitle">Manage my links</h3><button class="close" id="closeModal" aria-label="Close">×</button></div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+const DEFAULT_LINKS = [
+ {id:"cricket",title:"Cricket Moments Studio",desc:"Cricket scorecards, match history and shareable cricket moments.",url:"https://shankardaleibio.github.io/cricket-moments-studio/",category:"creator",icon:"🏏",featured:true},
+ {id:"calendar",title:"Odia Calendar 2027",desc:"Odia calendar and a celebration of Odisha's culture.",url:"https://shankardaleibio.github.io/odia-calendar-2027/",category:"culture",icon:"🗓️"},
+ {id:"dailyhub",title:"Shankar Daily Hub",desc:"My personal daily tools and useful digital hub.",url:"https://shankardaleibio.github.io/shankar-daily-hub/",category:"tools",icon:"✦"},
+ {id:"finance",title:"Shankar Finance Calculator",desc:"EMI, loan, interest and financial calculations.",url:"https://shankardaleibio.github.io/shankar-finance-calculator/",category:"tools",icon:"₹"},
+ {id:"contact",title:"Shankar Contact Website",desc:"Contact details and my personal profile.",url:"https://shankardaleibio.github.io/shankar-dalei-contact/",category:"contact",icon:"✉️"}
+];
+const STORAGE_KEY="shankar-links-personal-v1";
+let links=loadLinks();
+function loadLinks(){try{const x=JSON.parse(localStorage.getItem(STORAGE_KEY));return Array.isArray(x)?x:DEFAULT_LINKS.map(x=>({...x}));}catch{return DEFAULT_LINKS.map(x=>({...x}));}}
+function saveLinks(){localStorage.setItem(STORAGE_KEY,JSON.stringify(links));}
+const $=id=>document.getElementById(id);
+function safeUrl(value){try{const u=new URL(value);return ["http:","https:"].includes(u.protocol)?u.href:null;}catch{return null;}}
+function render(){
+ const q=$("search").value.trim().toLowerCase(),cat=$("category").value;
+ const visible=links.filter(l=>(cat==="all"||l.category===cat)&&`${l.title} ${l.desc} ${l.url} ${l.category}`.toLowerCase().includes(q));
+ $("links").innerHTML="";
+ visible.forEach(l=>{
+  const url=safeUrl(l.url);if(!url)return;
+  const a=document.createElement("a");a.className="link-card"+(l.featured?" featured":"");a.href=url;a.target="_blank";a.rel="noopener";
+  const icon=document.createElement("div");icon.className="link-icon";icon.textContent=l.icon||"↗";
+  const info=document.createElement("div");info.className="link-info";
+  const title=document.createElement("div");title.className="link-title";title.textContent=l.title;
+  const desc=document.createElement("p");desc.className="link-desc";desc.textContent=l.desc||url;
+  const tag=document.createElement("span");tag.className="link-tag";tag.textContent=l.category||"website";
+  info.append(title,desc,tag);
+  const arrow=document.createElement("span");arrow.className="open-arrow";arrow.textContent="↗";
+  a.append(icon,info,arrow);$("links").append(a);
+ });
+ $("empty").style.display=visible.length?"none":"block";
+ $("count").textContent=`${visible.length} ${visible.length===1?"project":"projects"}`;
+}
+$("search").addEventListener("input",render);$("category").addEventListener("change",render);
+function pageUrl(){return location.href.split("#")[0];}
+async function share(){if(navigator.share){try{await navigator.share({title:"Shankar Links — Shankar Dalei",text:"Explore my websites and social links.",url:pageUrl()});return;}catch(e){if(e.name==="AbortError")return;}}copy();}
+async function copy(){try{await navigator.clipboard.writeText(pageUrl());alert("Your page link copied!");}catch{prompt("Copy your page link:",pageUrl());}}
+$("shareBtn").onclick=share;$("shareTop").onclick=share;$("copyBtn").onclick=copy;
+function openModal(title,html){$("dialogTitle").textContent=title;$("modalBody").innerHTML=html;$("modal").classList.add("open");}
+function closeModal(){$("modal").classList.remove("open");}
+$("closeModal").onclick=closeModal;$("modal").addEventListener("click",e=>{if(e.target===$("modal"))closeModal();});
+$("qrBtn").onclick=()=>{const u=encodeURIComponent(pageUrl());openModal("My profile QR code",`<div class="qr-box"><img alt="QR code for Shankar Links" src="https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=${u}"><p>Scan to open your Shankar Links page.<br>QR generation needs an internet connection.</p><a class="tool-btn" target="_blank" rel="noopener" href="https://api.qrserver.com/v1/create-qr-code/?size=800x800&data=${u}">Open high-resolution QR</a></div>`);};
+function manage(){
+ const rows=links.map((l,i)=>`<div style="display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)"><span style="font-size:20px">${escapeHtml(l.icon||"↗")}</span><div style="flex:1;min-width:0"><b style="font-size:13px">${escapeHtml(l.title)}</b><div style="font-size:10px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${escapeHtml(l.url)}</div></div><button class="small-btn" data-edit="${i}">Edit</button><button class="small-btn" data-up="${i}" ${i===0?"disabled":""}>↑</button><button class="small-btn" data-down="${i}" ${i===links.length-1?"disabled":""}>↓</button><button class="small-btn" data-del="${i}">×</button></div>`).join("");
+ openModal("Manage my links",`<p style="font-size:12px;color:var(--muted);line-height:1.5">Changes save only in this browser on this device. To update the public website for everyone, edit the website source on GitHub.</p><div>${rows}</div><div class="form-actions"><button class="tool-btn primary" id="addLink">＋ Add a link</button><button class="tool-btn" id="resetLinks">Reset defaults</button></div>`);
+ $("addLink").onclick=()=>editLink(-1);$("resetLinks").onclick=()=>{if(confirm("Reset all links to the original list?")){links=DEFAULT_LINKS.map(x=>({...x}));saveLinks();render();manage();}};
+ $("modalBody").querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>editLink(+b.dataset.edit));
+ $("modalBody").querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{if(confirm("Delete this link from this device?")){links.splice(+b.dataset.del,1);saveLinks();render();manage();}});
+ $("modalBody").querySelectorAll("[data-up]").forEach(b=>b.onclick=()=>move(+b.dataset.up,-1));
+ $("modalBody").querySelectorAll("[data-down]").forEach(b=>b.onclick=()=>move(+b.dataset.down,1));
+}
+function move(i,d){const j=i+d;if(j<0||j>=links.length)return;[links[i],links[j]]=[links[j],links[i]];saveLinks();render();manage();}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function editLink(i){
+ const l=i<0?{title:"",desc:"",url:"https://",category:"tools",icon:"🔗",featured:false}:{...links[i]};
+ openModal(i<0?"Add a link":"Edit link",`<form id="linkForm"><div class="field"><label>Link title</label><input name="title" required maxlength="70" value="${escapeHtml(l.title)}"></div><div class="field"><label>Website URL (https://)</label><input name="url" type="url" required value="${escapeHtml(l.url)}"></div><div class="field"><label>Description</label><input name="desc" maxlength="140" value="${escapeHtml(l.desc||"")}"></div><div class="field"><label>Icon (emoji or symbol)</label><input name="icon" maxlength="5" value="${escapeHtml(l.icon||"🔗")}"></div><div class="field"><label>Category</label><select name="category">${["tools","culture","creator","contact"].map(c=>`<option value="${c}" ${l.category===c?"selected":""}>${c[0].toUpperCase()+c.slice(1)}</option>`).join("")}</select></div><div class="field"><label><input name="featured" type="checkbox" ${l.featured?"checked":""} style="width:auto"> Feature this link</label></div><div class="form-actions"><button class="tool-btn primary" type="submit">Save link</button><button class="tool-btn" type="button" id="cancelEdit">Cancel</button></div></form>`);
+ $("cancelEdit").onclick=manage;
+ $("linkForm").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),url=safeUrl(f.get("url"));if(!url){alert("Please enter a valid http or https website URL.");return;}const item={id:i<0?"custom-"+Date.now():links[i].id,title:String(f.get("title")).trim(),url,desc:String(f.get("desc")).trim(),icon:String(f.get("icon")).trim()||"🔗",category:f.get("category"),featured:f.has("featured")};if(i<0)links.push(item);else links[i]=item;saveLinks();render();manage();};
+}
+let deferredInstall=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferredInstall=e;$("installBtn").hidden=false;});
+$("installBtn").onclick=async()=>{if(!deferredInstall){alert("In Chrome, open the browser menu and choose Install app or Add to Home screen.");return;}deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null;$("installBtn").hidden=true;};
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));
+render();
+</script>
+</body>
+</html>
